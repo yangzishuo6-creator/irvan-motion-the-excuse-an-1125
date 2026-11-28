@@ -1,8 +1,8 @@
-# Write the make.fun contest entry and print its character count.
+# Write the single-line make.fun entry and print its character count without the newline.
 import os
 from pathlib import Path
 
-TEXT = "I lost the bounty. I spent my last token on 'Certainly.'"
+TEXT = "I lost the bounty. All my tests passed. I deleted the one that checked if it worked."
 
 
 def main():
